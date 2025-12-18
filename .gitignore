@@ -1,0 +1,17 @@
+# env
+.env
+
+# python
+python/.venv/
+python/__pycache__/
+python/.pytest_cache/
+python/*.pyc
+
+# node
+node/node_modules/
+node/npm-debug.log*
+node/yarn-error.log*
+
+# OS
+.DS_Store
+Thumbs.db

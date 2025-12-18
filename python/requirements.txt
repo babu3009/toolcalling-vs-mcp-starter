@@ -1,0 +1,5 @@
+openai>=1.0.0
+python-dotenv>=1.0.0
+
+# MCP (Python) + CLI extras as recommended in MCP docs
+mcp[cli]>=1.0.0
